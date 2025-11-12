@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Administración de Inventarios</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>📦 Administración de Inventarios</h1>
+    <nav>
+      <button data-view="stock">Ver Stock</button>
+      <button data-view="movimientos">Movimientos</button>
+      <button data-view="nuevo">Registrar Entrada/Salida</button>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+
+  <script>
+    window.API_BASE = 'http://localhost:8000'; // tu backend
+  </script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
